@@ -14,6 +14,7 @@ BIML
 
 SQL CLusters
 [Scenarios for Clusters](https://kb.acronis.com/content/8504)
+ BO FOC [FOC](https://www.brentozar.com/sql/sql-server-failover-cluster/)
 
 SQL FinBuild
 [Docs](https://web.archive.org/web/20151002230732/http://sqlserverfinebuild.codeplex.com:80/documentation)
