@@ -17,6 +17,7 @@ SQL CLusters
 
 SQL FinBuild
 [Docs](https://web.archive.org/web/20150921013742/http://sqlserverfinebuild.codeplex.com/wikipage?title=SQL%202012%20Media%20Preparation&referringTitle=SQL%20Media%20Preparation#SQL)
+ Home: [Home](https://web.archive.org/web/20151005161808/http://sqlserverfinebuild.codeplex.com:80/)
 
 SQL Auto-tuning
 [auto-Tuning](https://littlekendra.com/2017/12/04/auto-tuning-and-the-1-mindset-problem-i-had-as-a-dba/)
