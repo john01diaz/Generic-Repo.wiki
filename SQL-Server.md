@@ -25,4 +25,5 @@ SQL Auto-tuning
 
 Brent Ozar 
 SPBlitz [sPBlitz](https://www.brentozar.com/blitz/)
+DAsh Board [DB](https://www.brentozar.com/first-aid/first-responder-kit-power-bi-dashboard/)
 
