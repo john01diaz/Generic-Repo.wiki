@@ -5,6 +5,7 @@ SQL Containers
 
 Trace flags
 [Trace Flags](https://www.sqlskills.com/blogs/paul/the-pros-and-cons-of-trace-flags/)
+[Trace Flag List](http://www.sqlservice.se/updated-microsoft-sql-server-trace-flag-list/)
 
 BIML
 [BIML](http://www.bimlscript.com/walkthrough/Details/3105)
