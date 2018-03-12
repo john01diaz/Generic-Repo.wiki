@@ -15,3 +15,6 @@ BIML
 SQL CLusters
 [Scenarios for Clusters](https://kb.acronis.com/content/8504)
 
+SQL FinBuild
+[Docs](https://web.archive.org/web/20150921013742/http://sqlserverfinebuild.codeplex.com/wikipage?title=SQL%202012%20Media%20Preparation&referringTitle=SQL%20Media%20Preparation#SQL)
+
