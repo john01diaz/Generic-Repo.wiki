@@ -6,3 +6,6 @@ SQL Containers
 Trace flags
 [Trace Flags](https://www.sqlskills.com/blogs/paul/the-pros-and-cons-of-trace-flags/)
 
+BIML
+[BIML](http://www.bimlscript.com/walkthrough/Details/3105)
+
