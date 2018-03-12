@@ -5,7 +5,7 @@ SQL Containers
 
 Trace flags
 [Trace Flags](https://www.sqlskills.com/blogs/paul/the-pros-and-cons-of-trace-flags/) 
- List (!)  [Trace Flag List](http://www.sqlservice.se/updated-microsoft-sql-server-trace-flag-list/)
+ List (1)  [Trace Flag List](http://www.sqlservice.se/updated-microsoft-sql-server-trace-flag-list/)
  List (2) [List 2](http://www.sqlservercentral.com/articles/trace+flags/70131/)
 
 
