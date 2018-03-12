@@ -22,3 +22,7 @@ SQL FinBuild
 
 SQL Auto-tuning
 [auto-Tuning](https://littlekendra.com/2017/12/04/auto-tuning-and-the-1-mindset-problem-i-had-as-a-dba/)
+
+Brent Ozar 
+SPBlitz [sPBlitz](https://www.brentozar.com/blitz/)
+
