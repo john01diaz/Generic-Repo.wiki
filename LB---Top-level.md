@@ -16,7 +16,7 @@ SQL CLusters
 [Scenarios for Clusters](https://kb.acronis.com/content/8504)
 
 SQL FinBuild
-[Docs](https://web.archive.org/web/20150921013742/http://sqlserverfinebuild.codeplex.com/wikipage?title=SQL%202012%20Media%20Preparation&referringTitle=SQL%20Media%20Preparation#SQL)
+https://web.archive.org/web/20151002230732/http://sqlserverfinebuild.codeplex.com:80/documentation
  Home: [Home](https://web.archive.org/web/20151005161808/http://sqlserverfinebuild.codeplex.com:80/)
 
 SQL Auto-tuning
