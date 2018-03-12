@@ -9,3 +9,6 @@ Trace flags
 BIML
 [BIML](http://www.bimlscript.com/walkthrough/Details/3105)
 
+SQL CLusters
+[Scenarios for Clusters](https://kb.acronis.com/content/8504)
+
