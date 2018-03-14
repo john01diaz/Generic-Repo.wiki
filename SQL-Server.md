@@ -27,3 +27,5 @@ Brent Ozar
 SPBlitz [sPBlitz](https://www.brentozar.com/blitz/)
 Dash Board [DB](https://www.brentozar.com/first-aid/first-responder-kit-power-bi-dashboard/)
 
+Migration checKlist
+[checklist](https://www.mssqltips.com/sqlservertip/1936/sql-server-database-migration-checklist/)
