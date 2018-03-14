@@ -6,6 +6,9 @@ SQL Containers
 Contrainers - General
 [containers](http://searchitoperations.techtarget.com/definition/Docker-Hub)
 
+SQL commands for containers
+[sql CMD](http://searchsqlserver.techtarget.com/tip/Use-these-commands-to-deploy-SQL-Server-Docker-containers)
+
 Trace flags
 [Trace Flags](https://www.sqlskills.com/blogs/paul/the-pros-and-cons-of-trace-flags/) 
  List (1)  [Trace Flag List](http://www.sqlservice.se/updated-microsoft-sql-server-trace-flag-list/)
