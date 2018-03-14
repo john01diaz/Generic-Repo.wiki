@@ -29,3 +29,6 @@ Dash Board [DB](https://www.brentozar.com/first-aid/first-responder-kit-power-bi
 
 Migration checKlist
 [checklist](https://www.mssqltips.com/sqlservertip/1936/sql-server-database-migration-checklist/)
+
+Google Drive link
+[GDL](https://drive.google.com/drive/my-drive)
